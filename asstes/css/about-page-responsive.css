@@ -1,0 +1,16 @@
+/* Media Queries small screens */
+@media screen and (max-width:600px) {
+    .about-container{
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    .about-image{
+        border-radius: var(--radius-6);
+        box-shadow: none;
+    }
+    .instructors-list{
+        gap: 2rem;
+        width: 80%;
+        margin-inline: auto;
+    }
+}

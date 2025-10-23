@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driving School | Gallery </title>
+    <!-- Iconscout CDN -->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css"> 
+        <!-- Swiper JS Min CSS -->   
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- Main CSS  -->
+     <link rel="stylesheet" href="../../asstes/css/style.css">
+     <!-- Common CSS  -->
+     <link rel="stylesheet" href="../../index.css">
+     <!-- Responsive CSS -->
+      <!-- Gallery CSS  -->
+       <link rel="stylesheet" href="../../asstes/css/gallery.css">
+      <!-- Gallery Page CustomCSS  -->
+      <link rel="stylesheet" href="../../asstes/css/gallery.css">
+       <!-- Main Responsive Link -->
+      <link rel="stylesheet" href="../../asstes/css/responsive.css">
+      <!-- About Page Responsive  -->
+      <link rel="stylesheet" href="../../asstes/css/about-page-responsive.css">
+</head>
+<body>
+        <!-- Navbar Section -->
+        <header>
+          <nav>
+            <div class="container nav-container">
+                <a href="../../index.html" class="logo">jk</a>
+                <div class="nav-content">
+                  <menu class="nav-menu">
+                    <a href="../../index.html">home</a>
+                    <a href="../../asstes/About/about.html">about</a>
+                    <a href="../../asstes/Gallery/gallery.html" class="active">gallery</a>
+                    <a href="../../asstes/Programs/programs.html">programs</a>
+                    <a href="../../asstes/Faqs/faps.html">fqas</a>
+                    <a href="../../asstes/Contact/contact.html">contact us</a>
+                  </menu>
+                  <button class="theme-btn"><i class="uil uil-moon"></i></button>
+                  <button class="nav-open-btn"><i class="uil uil-bars"></i></button>
+                  <button class="nav-close-btn"><i class="uil uil-multiply"></i></button>
+                </div>
+            </div>
+         </nav>
+        </header>
+        <!-- Gallery Start Here-->
+        <div class="page-section">
+          <div class="page-content">
+              <h2>our gallery</h2>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+          </div>
+       </div>
+         <!-- Gallery Title  -->
+         <section class="gallery">
+          <div class="container gallery-container">
+              <menu class="gallery-filters">
+                <button data-filter="all">All</button>
+                <button data-filter=".graudates">Category A</button>
+                <button data-filter=".practicals">Category B</button>
+                <button data-filter=".theories">Category C</button>
+              </menu>
+              <!-- Gallery Images -->
+              <ul class="gallery-images">
+                <li class="mix graudates" data-order="1"><img src="../../asstes/img/graduate1.jpg" alt=""></li>
+                <li class="mix theories" data-order="2"><img src="../../asstes/img/theory1.webp" alt=""></li>
+                <li class="mix theories" data-order="3"><img src="../../asstes/img/theory2.jpg" alt=""></li>
+                <li class="mix practicals" data-order="4"><img src="../../asstes/img/practical1.jpg" alt=""></li>
+                <li class="mix theories" data-order="5"><img src="../../asstes/img/theory3.jpg" alt=""></li>
+                <li class="mix practicals" data-order="6"><img src="../../asstes/img/practical2.jpg" alt=""></li>
+                <li class="mix graudates" data-order="7"><img src="../../asstes/img/graduate2.webp" alt=""></li>
+                <li class="mix practicals" data-order="8"><img src="../../asstes/img/practical3.jpeg" alt=""></li>
+                <li class="mix practicals" data-order="9"><img src="../../asstes/img/practical4.jpg" alt=""></li>
+                <li class="mix graudates" data-order="10"><img src="../../asstes/img/graduate3.jpg" alt=""></li>
+                <li class="mix theories" data-order="11"><img src="../../asstes/img/theory4.jpg" alt=""></li>
+                <li class="mix graudates" data-order="12"><img src="../../asstes/img/graduate5.jpg" alt=""></li>
+                <li class="mix graudates" data-order="13"><img src="../../asstes/img/graduate6.jpg" alt=""></li>
+                <li class="mix practicals" data-order="14"><img src="../../asstes/img/practical7.jpg" alt=""></li>
+                <li class="mix theories" data-order="15"><img src="../../asstes/img/theory5.webp" alt=""></li>
+                <li class="mix practicals" data-order="16"><img src="../../asstes/img/practical8.jpg" alt=""></li>
+              </ul>  
+          </div>
+         </section>
+
+
+
+        
+        <!-- Footer Start Here-->
+        <footer class="footer">
+            <div class="container footer-container">
+              <div class="footer-menu">
+                <a href="#">privacy</a>
+                <a href="#">terms and conditions</a>
+                <a href="#">other interst</a>
+              </div>
+              <div class="footer-social">
+                <a href="#" target="_blank"><i class="uil uil-instagram-alt"></i></a>
+                <a href="#" target="_blank"><i class="uil uil-facebook-f"></i></a>
+                <a href="#" target="_blank"><i class="uil uil-twitter"></i></a>
+              </div>
+            </div>
+            <p class="footer-copyright">
+              &copy; 2025 all rights reserved <a href="#">joy talukder</a>
+            </p>
+        </footer>
+
+
+        <!-- Mixitup JS CDN -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/mixitup/3.3.1/mixitup.min.js" integrity="sha512-nKZDK+ztK6Ug+2B6DZx+QtgeyAmo9YThZob8O3xgjqhw2IVQdAITFasl/jqbyDwclMkLXFOZRiytnUrXk/PM6A==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+          <script>
+            const containerEl = document.querySelector('.gallery-images');
+            var mixer = mixitup(containerEl, {
+              selectors: {
+                  target: '.mix'
+              },
+              animation: {
+                  duration: 300
+              }
+          });
+          </script>
+
+
+
+
+        <!-- Main JS  -->
+         <script src="../../asstes/JS/main.js"></script>
+</body>
+</html>

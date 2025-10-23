@@ -1,0 +1,167 @@
+/* Media Queries Small screens  */
+@media screen and (max-width: 600px) {
+    .container {
+        width: var(--container-w-md);
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    h3 {
+        font-size: 1rem;
+    }
+
+    section {
+        padding: 7rem 0;
+    }
+
+    .btn {
+        padding: 1.5rem;
+        font-size: 0.8rem;
+    }
+
+    .hero-section {
+        padding-top: 8.5rem;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-image {
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+        margin-top: 3.5rem;
+    }
+
+    .hero-img {
+        border-radius: var(-radius-5);
+        width: 100%;
+        box-shadow: none;
+    }
+
+    .hero-img:nth-child(1),
+    .hero-image:nth-child(3),
+    .hero-image:nth-child(5) {
+        display: none;
+    }
+
+    .hero-cat {
+        gap: 1rem;
+        margin-top: 1.5rem;
+    }
+
+    .nav-content {
+        gap: 3rem;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 4rem;
+        right: 4%;
+        flex-direction: column;
+        gap: 0;
+        width: 16rem;
+        display: none;
+        perspective: 200px;
+    }
+
+    .nav-menu a {
+        background: linear-gradient(var(--color-gray-800), var(--color-gray-700));
+        color: var(--color-gray-0);
+        height: 4rem;
+        display: grid;
+        place-items: center;
+        width: 100%;
+        box-shadow: -2rem 4rem 3rem rgba(0, 0, 0, 0.2);
+        border: 1px solid var(--color-gray-700);
+        animation: animation1 300ms ease forwards;
+        transform: rotateX(90deg);
+        opacity: 0;
+        transform-origin: top;
+    }
+
+    @keyframes animation1 {
+        to {
+            transform: rotateX(0);
+            opacity: 1;
+        }
+    }
+
+    .nav-menu a.active {
+        background-color: var(--color-primary);
+        color: var(--color-gray-0);
+    }
+
+    .nav-open-btn {
+        display: inline-block;
+    }
+    /* About Page Responsive */
+    .about-page-section{
+        height: 20rem;
+    }
+    .about-content{
+        width: var(--container-w-md);
+    }
+
+    /* About Section Responsive CSS */
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .about-left {
+        border-radius: 3rem;
+        box-shadow: none;
+    }
+
+    .programs-item {
+        width: 80%;
+        margin-inline: auto;
+    }
+    .whyus-container{
+        grid-template-columns: 1fr;
+    }
+    .whyus-left{
+        text-align: center;
+    }
+    .whyus-right{
+        grid-template-columns: 1fr;
+        width: 80%;
+        margin-inline: auto;
+    }
+    .process-left{
+        grid-template-columns: 1fr;
+    }
+    .packages-buttons{
+        flex-direction: column;
+    }
+    .packages tr{
+        display: flex;
+        flex-direction: column;
+    }
+    .packages td, .packages th{
+        padding: 0.7rem;
+    }
+
+    /* Footer Section Responsive CSS */
+    .footer-container {
+        flex-direction: column;
+        gap: 5rem;
+    }
+
+    .footer-menu {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .footer-social {
+        gap: 2rem;
+    }
+
+}

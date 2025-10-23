@@ -1,0 +1,52 @@
+.gallery{
+    margin: 5rem 0;
+}
+.gallery-container{
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+.gallery-filters{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+.gallery-filters button{
+    padding: 1.5rem 2rem;
+    box-shadow:0 0.7rem 0 var(--color-gray-100);
+    border-radius: var(--radius-3);
+    background-color: var(--color-gray-0);
+    color: var(--color-gray-900);
+}
+.gallery-filters button.mixitup-control-active{
+    background-color: var(--color-primary);
+    color: var(--color-gray-0);
+}
+.gallery-filters button:hover{
+    box-shadow:none;
+}   
+.gallery-images{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+    gap: 2rem;
+}   
+.gallery-images li{
+    border-radius: var(--radius-5);
+    overflow: hidden;
+}
+
+
+/* Media Screen Responsive Tablette */
+
+@media screen and (min-width: 600px) {
+    .gallery-images{
+        gap: 1rem;
+    }
+    .gallery-filters{
+        display: flex;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.5rem 1rem;
+    }
+}
+
